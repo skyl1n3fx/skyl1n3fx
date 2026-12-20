@@ -30,6 +30,10 @@
 <img src="https://img.shields.io/badge/TypeScript-7fe8ff?style=for-the-badge&logo=typescript&logoColor=1d1b4d" />
 <img src="https://img.shields.io/badge/Rust-ffd83d?style=for-the-badge&logo=rust&logoColor=1d1b4d" />
 <img src="https://img.shields.io/badge/Claude-cdb8ff?style=for-the-badge&logo=anthropic&logoColor=1d1b4d" />
+<img src="https://img.shields.io/badge/Gemini-7fe8ff?style=for-the-badge&logo=googlegemini&logoColor=1d1b4d" />
+<img src="https://img.shields.io/badge/Grok-1d1b4d?style=for-the-badge&logo=x&logoColor=ffd83d" />
+<img src="https://img.shields.io/badge/DeepSeek-b8f5da?style=for-the-badge&logo=deepseek&logoColor=1d1b4d" />
+<img src="https://img.shields.io/badge/OpenRouter-ffd83d?style=for-the-badge&logo=openrouter&logoColor=1d1b4d" />
 <img src="https://img.shields.io/badge/Docker-b8f5da?style=for-the-badge&logo=docker&logoColor=1d1b4d" />
 <img src="https://img.shields.io/badge/PostgreSQL-ff4fa3?style=for-the-badge&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/Linux-1d1b4d?style=for-the-badge&logo=linux&logoColor=ffd83d" />
